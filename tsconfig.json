@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+        "lib": ["es2017", "dom"]
+    },
+    "include": [
+        "src/**/*.ts",
+        "node_modules/bc-stubs/bc/**/*.d.ts"
+    ]
+}

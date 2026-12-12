@@ -1,0 +1,16 @@
+{
+	"scripts": {
+		"build": "node build.js"
+	},
+	"devDependencies": {
+		"bondage-club-mod-sdk": "^1.2.0",
+		"esbuild": "^0.19.12",
+		"prettier": "^3.5.3"
+	},
+	"dependencies": {
+		"@socket.io/component-emitter": "^3.1.2",
+		"bc-stubs": "^118.0.0",
+		"socket.io-client": "^4.8.1",
+		"typescript": "^5.9.2"
+	}
+}
